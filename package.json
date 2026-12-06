@@ -1,11 +1,8 @@
 {
   "name": "jasna-ltx-site",
   "private": true,
-  "description": "Jasna-LTX static site + Pages Functions API",
+  "description": "Jasna-LTX static site - deployed directly by Cloudflare Pages",
   "scripts": {
-    "deploy": "wrangler pages deploy . --project-name=jasna-ltx --branch=main"
-  },
-  "devDependencies": {
-    "wrangler": "^4.165.0"
+    "deploy": "echo 'Cloudflare Pages deploys the repository root automatically'"
   }
 }
